@@ -1,6 +1,9 @@
-/renders/
 /cache/
-*.blend[0-9]*
+/previews/
+/renders/
+/.venv/
 __pycache__/
+*.pyc
+*.log
 Thumbs.db
 .DS_Store
